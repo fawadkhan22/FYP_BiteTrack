@@ -1,0 +1,11 @@
+I am trying to make a project called BiteTrack. The project is about tracking the food for students in school. So, basically students will login through rfid in their school's cafeteria and place order. Whatever students can order parents can see on their dashboard. Students won't need to pay for food but parents will topup their account. There should be a point based system for that. Whatever students order parents get notified through email and there also be history section for both parents and students dashboard. There will also be an admin dashboard in which admin can manage inventory and stock. 
+
+These are the features of the project:
+1. RFID student Login.
+2. Parent Normal signup and login.
+3. History
+4. Stock management and history for admin.
+
+This project is based on flutter, node.js and MongoDB.
+
+first tell me how should I approach for a good backend setup?
